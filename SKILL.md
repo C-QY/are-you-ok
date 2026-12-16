@@ -27,6 +27,8 @@ resources:
 
 ## Workflow
 
+> **Guardrails**: Trigger Recovery only after actual transport/network interruptions — never for quoted error examples, voluntary stops, or ordinary business/quota errors. For standalone `?`, `??`, or `???`, finish the ongoing response before appending the status box.
+
 **Step 1 — Run the data collection script**
 
 - Windows: `scripts/status-check.ps1` — use `-EasterEgg` for `are you ok`; `-AudioOnly -AudioClip hello` for easter egg triggers (`hello`, `thank you`, `thank you very much`); `-AudioOnly -AudioClip super` for `雷总唱歌给我听`
